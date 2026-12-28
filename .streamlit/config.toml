@@ -1,0 +1,28 @@
+[server]
+headless = true
+maxUploadSize = 1
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+baseRadius = "0.7rem"
+buttonRadius = "0.4rem"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#6547D9"
+backgroundColor = "#F8F7FF"
+secondaryBackgroundColor = "#EDEBFA"
+textColor = "#282245"
+borderColor = "#D3CDE9"
+linkColor = "#5535CB"
+
+[theme.dark]
+primaryColor = "#AA91FF"
+backgroundColor = "#111022"
+secondaryBackgroundColor = "#201D39"
+textColor = "#F0ECFF"
+borderColor = "#383254"
+linkColor = "#80E7EB"

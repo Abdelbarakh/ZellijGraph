@@ -11,6 +11,10 @@
 
 ZellijGraph converts explicit entity relationships into an interactive, navigable graph. Focus on an entity, explore its neighborhood, and inspect where each relationship came from. A lightweight Python prototype that runs without paid APIs, an external graph database, a model download, or a GPU.
 
+
+**Zellij Studio · [Project website](https://abdelbarakh.github.io/ZellijGraph/)** · [Share feedback](https://github.com/Abdelbarakh/ZellijGraph/issues)
+
+
 ## Features
 
 - Enter one relationship or import explicit `subject | relation | object` triples.
@@ -132,3 +136,7 @@ Local verification: 31 automated tests passed; Ruff and dependency checks passed
 - A small local graph is the scope; multiuser persistence, authentication, graph-database scale, and richer extraction are future work.
 
 [Security policy](SECURITY.md) · [MIT License](LICENSE)
+
+## Website
+
+[Public project showcase](https://abdelbarakh.github.io/ZellijGraph/) presents actual screenshots and installation instructions. GitHub Pages serves static content only; run the Python application locally as documented above.

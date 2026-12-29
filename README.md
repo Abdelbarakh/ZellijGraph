@@ -137,6 +137,8 @@ Local verification: 31 automated tests passed; Ruff and dependency checks passed
 
 [Security policy](SECURITY.md) · [MIT License](LICENSE)
 
-## Website
+## Website and browser edition
+
+**[Launch the interactive browser edition](https://abdelbarakh.github.io/ZellijGraph/app/)** — no installation or account required. This is a separate, browser-native implementation of the project's core workflow. It does not run the Python backend; the original full application is unchanged. See the browser page for feature differences.
 
 [Public project showcase](https://abdelbarakh.github.io/ZellijGraph/) presents actual screenshots and installation instructions. GitHub Pages serves static content only; run the Python application locally as documented above.

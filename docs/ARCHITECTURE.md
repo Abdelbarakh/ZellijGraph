@@ -25,3 +25,13 @@ Each browser session owns its own GraphStore object. Initially it includes synth
 ## Design language
 
 Light uses frost lavender, ink violet and cyan punctuation; dark uses deep indigo, lilac and the same cyan. The node diamonds and pixel emblem connect the brand to a geometric knowledge atlas. Typography remains legible for long labels rather than applying a pixel font to body text. The graph occupies the principal desktop area; controls stack on narrower screens. Native Streamlit light and dark theming is used instead of custom JS.
+
+## Data flow
+
+```mermaid
+flowchart LR
+  A[Explicit triples] --> B[Parse and validate]
+  B --> C[Session graph store]
+  C --> D[Neighborhood traversal]
+  D --> E[Visualization and provenance]
+```

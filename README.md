@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/License-MIT-146659" alt="MIT">
 </p>
 
+<!-- zellij-language-nav -->
+**English** · [العربية](docs/README_ar.md) · [Deutsch](docs/README_de.md) · [Français](docs/README_fr.md) · [हिन्दी](docs/README_hi.md) · [Español](docs/README_es.md) · [Português (Brasil)](docs/README_pt-BR.md) · [简体中文](docs/README_zh-CN.md) · [日本語](docs/README_ja.md) · [한국어](docs/README_ko.md)
+<!-- /zellij-language-nav -->
+
 ZellijGraph converts explicit entity relationships into an interactive, navigable graph. Focus on an entity, explore its neighborhood, and inspect where each relationship came from. A lightweight Python prototype that runs without paid APIs, an external graph database, a model download, or a GPU.
 
 

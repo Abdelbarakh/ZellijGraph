@@ -25,6 +25,10 @@ ZellijGraph converts explicit entity relationships into an interactive, navigabl
 **Zellij Studio · [Project website](https://abdelbarakh.github.io/ZellijGraph/)** · [Share feedback](https://github.com/Abdelbarakh/ZellijGraph/issues)
 
 
+<!-- technical-navigation:start -->
+**Engineering & technical documentation:** [Engineering quality](docs/ENGINEERING.md) · [Architecture & data flow](docs/ARCHITECTURE.md) · [Inline workflow diagram](#architecture) · [Engineering case study](docs/CASE_STUDY.md) · [Threat model](docs/THREAT_MODEL.md) · [CI & build status](https://github.com/Abdelbarakh/ZellijGraph/actions) · [Tests & verification](#testing)
+<!-- technical-navigation:end -->
+
 <!-- platform-access:start -->
 ## Downloads & quick install
 
